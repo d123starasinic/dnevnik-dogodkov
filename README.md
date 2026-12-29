@@ -40,11 +40,16 @@ Tukaj v README (ikona svinčnika) izpolnite tabelo:
 
 | Napaka | Vzrok | Popravek | Kako sem preveril |
 | --- | --- | --- | --- |
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
+| 1 | Napačen selektor za seznam v `script.js`, zato se ni izrisal. | Selektor sem popravil na `#seznam`. | V brskalniku sem dodal/izbrisal dogodek in preveril, da v Console ni rdečih napak. |
+| 2 | Napaka pri pretvarjanju stanja v JSON ob shranjevanju v `localStorage`. | Popravil sem na `JSON.stringify(dogodki)`. | Dodajanje dogodka, `F5` in pregled ključa `dogodki-vajaA` v DevTools > Application > Local storage. |
+| 3 | Nepravilna primerjava datumov pri sortiranju v `prikazi()`. | Sortiranje sem uredil z `a.datum.localeCompare(b.datum)`. | Vnesel sem več dogodkov z različnimi datumi in preveril vrstni red. |
 
 Če ste uporabljali AI, dodajte kratek **dnevnik rabe AI**: datum, orodje, povzetek poziva, kaj ste prevzeli in kako ste preverili.
+- **Datum:** 2026-12-29
+- **Orodje:** Gemini
+- **Povzetek poziva:** Odprava napak v `script.js`, dodajanje/poravnava polja `lokacija` v `index.html` in `style.css`, odprava podvojenega gumba in preverjanje shranjevanja.
+- **Kaj sem prevzel:** `lokacijaDel` z obrnjenimi narekovaji, uskladitev polj in dogodka, popravke HTML/CSS.
+- **Kako sem preveril:** Commit na GitHub, zelena gradnja v Actions, `Ctrl+F5` / `Cmd+Shift+R`, vnos z lokacijo, `F5`, Console in `localStorage`.
 
 ## 5. Oddaja
 
